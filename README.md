@@ -172,7 +172,7 @@ This project can be deployed using:
 Java Full Stack Developer
 
 - Email: chandrashekharsaini322@gmail.com
-- LinkedIn: https://linkedin.com/in/your-linkedin
+- LinkedIn: https://www.linkedin.com/in/chandra-shekhar-saini-772b53249/
 - GitHub: https://github.com/ChandraShekharSaini
 
 ---
